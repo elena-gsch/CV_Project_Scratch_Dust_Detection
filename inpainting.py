@@ -2,7 +2,7 @@ import cv2
 
 # Load original and mask images
 
-original = cv2.imread('base.jpg')
+original = cv2.imread('test_img/airplane_women_color.jpg')
 mask = cv2.imread('mask.png',0)
 
 # Apply Telea inpainting algorithm with a 3x3 kernel

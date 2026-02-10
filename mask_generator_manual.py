@@ -77,4 +77,4 @@ class HSV_MODIFIER:
     def nothing(self, x):
         pass
 
-HSV_MODIFIER('./painted_photo.png') # Create an instance of the class pointing our image
+HSV_MODIFIER('./test_img/airplane_women_color_marked.jpg') # Create an instance of the class pointing our image

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+dataset_documerica/
+unet_out/
+hybrid_out/
+*.pyc
